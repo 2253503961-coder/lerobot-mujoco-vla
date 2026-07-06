@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo apt-get update -qq)",
+      "Bash(sudo apt-get install -y -qq xvfb)",
+      "Bash(conda install *)",
+      "Bash(nohup Xvfb :1 *)",
+      "Bash(DISPLAY=:1 xdpyinfo)",
+      "Bash(python *)",
+      "Bash(git lfs *)",
+      "Bash(pip index *)",
+      "Bash(pip install *)",
+      "Bash(pip list *)",
+      "Bash(ln -sf ~/.cache/huggingface/hub/models--HuggingFaceTB--SmolVLM2-500M-Video-Instruct/snapshots/*/ ./SmolVLM2-500M-Video-Instruct)",
+      "Bash(python3 *)"
+    ]
+  }
+}

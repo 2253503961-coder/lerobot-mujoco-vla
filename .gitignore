@@ -1,0 +1,22 @@
+# 模型权重
+*.onnx
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# checkpoint目录
+checkpoints/
+ckpt/
+
+# 模型目录
+SmolVLM2-500M-Video-Instruct/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
